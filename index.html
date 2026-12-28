@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Batool Yusuf | Software Engineer</title>
+  <meta name="description" content="Batool Yusuf — Software Engineer, Oracle Certified Java SE 17 Developer, and AWS Certified Cloud Practitioner. Explore my experience, skills, education, and achievements.">
+  <meta property="og:title" content="Batool Yusuf | Software Engineer">
+  <meta property="og:description" content="Explore Batool Yusuf's software engineering background, technical skills, experience, education, and achievements.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --white: #ffffff;
+      --ink: #211c2d;
+      --muted: #625b70;
+      --purple: #6943b6;
+      --deep-purple: #422677;
+      --lavender: #f3eefb;
+      --line: #e5ddee;
+      --shadow: 0 18px 50px rgba(66, 38, 119, .10);
+      --content: 1180px;
+      --radius: 24px;
+      --header-height: 78px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-height) + 30px); }
+    body { margin: 0; background: var(--white); color: var(--ink); font: 400 16px/1.75 'Inter', system-ui, sans-serif; }
+    h1, h2, h3, h4, p { margin-top: 0; }
+    h1, h2, h3, h4, .brand { font-family: 'Manrope', system-ui, sans-serif; }
+    h2 { font-size: clamp(2rem, 4vw, 3.25rem); line-height: 1.12; font-weight: 800; letter-spacing: -.055em; margin-bottom: 28px; }
+    h3 { font-size: 1.3rem; line-height: 1.4; font-weight: 800; letter-spacing: -.025em; margin-bottom: 6px; }
+    h4 { font-size: 1.05rem; margin: 0 0 7px; line-height: 1.5; }
+    p { margin-bottom: 0; }
+    a { color: var(--purple); text-underline-offset: 4px; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    button { font: inherit; }
+    a:focus-visible, button:focus-visible { outline: 3px solid var(--deep-purple); outline-offset: 5px; border-radius: 5px; }
+    ::selection { background: var(--lavender); color: var(--deep-purple); }
+    .container { width: min(var(--content), calc(100% - 96px)); margin-inline: auto; }
+    .skip-link { position: fixed; top: 12px; left: 12px; z-index: 100; transform: translateY(-180%); padding: 10px 18px; background: var(--deep-purple); color: var(--white); border-radius: 8px; }
+    .skip-link:focus { transform: translateY(0); }
+    .site-header { position: sticky; top: 0; z-index: 20; background: var(--white); border-bottom: 1px solid var(--line); }
+    .header-inner { min-height: var(--header-height); display: flex; align-items: center; justify-content: space-between; gap: 28px; }
+    .brand { display: flex; flex-shrink: 0; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font-size: 1.05rem; font-weight: 800; letter-spacing: -.035em; }
+    .nav { display: flex; align-items: center; gap: clamp(14px, 2vw, 29px); }
+    .nav a { position: relative; color: var(--muted); font-size: .84rem; font-weight: 600; text-decoration: none; white-space: nowrap; padding: 12px 0; transition: color .18s ease; }
+    .nav a::after { content: ''; position: absolute; left: 0; right: 0; bottom: 4px; height: 2px; transform: scaleX(0); background: var(--purple); transform-origin: left; transition: transform .18s ease; }
+    .nav a:hover, .nav a[aria-current='location'] { color: var(--deep-purple); }
+    .nav a:hover::after, .nav a[aria-current='location']::after { transform: scaleX(1); }
+    .menu-toggle { display: none; border: 1px solid var(--line); background: var(--white); color: var(--deep-purple); padding: 8px 12px; border-radius: 8px; cursor: pointer; gap: 8px; align-items: center; font-size: .9rem; font-weight: 600; }
+    .menu-icon { width: 16px; height: 12px; display: inline-block; border-top: 2px solid currentColor; border-bottom: 2px solid currentColor; position: relative; }
+    .menu-icon::after { content: ''; height: 2px; background: currentColor; position: absolute; inset: 3px 0 auto; }
+    .hero { padding: 82px 0 76px; }
+    .hero-layout { display: block; }
+    .hero h1 { font-size: clamp(3.55rem, 7.5vw, 7.25rem); font-weight: 800; line-height: .98; letter-spacing: -.085em; margin-bottom: 28px; }
+    .hero h1 span { display: block; }
+    .hero h1 span:last-child { color: var(--purple); }
+    .role { max-width: 650px; color: var(--ink); font-size: clamp(1.05rem, 2vw, 1.35rem); font-weight: 600; line-height: 1.65; margin-bottom: 21px; }
+    .welcome { color: var(--muted); max-width: 530px; font-size: 1.02rem; margin-bottom: 29px; }
+    .button { display: inline-flex; min-height: 50px; align-items: center; justify-content: center; gap: 16px; padding: 12px 22px; border: 1px solid var(--purple); border-radius: 9px; background: var(--purple); color: var(--white); font-size: .95rem; font-weight: 700; text-decoration: none; transition: background .2s ease, transform .2s ease; }
+    .button:hover { background: var(--deep-purple); transform: translateY(-3px); }
+    .button:active { transform: translateY(0); }
+    .arrow { font-size: 1.2em; line-height: 1; }
+    .section { padding: 76px 0; border-top: 1px solid var(--line); }
+    .tint { background: #faf8fd; }
+    .section-head { margin-bottom: 32px; }
+    .section-head h2 { margin-bottom: 0; }
+    .section-head::before { content: ''; display: block; background: var(--purple); width: 38px; height: 4px; border-radius: 4px; margin-bottom: 17px; }
+    .about-layout { display: grid; grid-template-columns: 1.35fr 1fr; align-items: stretch; gap: clamp(36px, 6vw, 88px); }
+    .about-copy { color: var(--muted); font-size: 1.05rem; }
+    .about-copy p + p { margin-top: 17px; }
+    .academic-summary { background: var(--lavender); border: 1px solid var(--line); border-left: 4px solid var(--purple); border-radius: 13px; padding: 24px 26px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px 22px; align-content: center; }
+    .academic-summary .stat:first-child { grid-column: 1 / -1; border-bottom: 1px solid var(--line); padding-bottom: 18px; }
+    .stat-value { display: block; font-family: 'Manrope', system-ui, sans-serif; font-size: clamp(1.6rem, 3vw, 2.5rem); line-height: 1.18; font-weight: 800; letter-spacing: -.05em; color: var(--deep-purple); }
+    .stat-label { display: block; color: var(--muted); font-size: .88rem; margin-top: 3px; }
+    .skills-list { display: grid; grid-template-columns: 1fr 1fr; gap: 0 42px; }
+    .skill-group { border-top: 1px solid var(--line); padding: 23px 0; display: grid; gap: 12px; align-content: start; }
+    .skill-group h3 { font-size: 1.07rem; margin: 0; }
+    .tags { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0; }
+    .tags li { display: inline-flex; padding: 6px 11px; border-radius: 6px; border: 1px solid var(--line); background: var(--white); color: var(--deep-purple); font-size: 1rem; font-weight: 500; line-height: 1.5; }
+    .timeline { list-style: none; margin: 0; padding: 0; }
+    .timeline-item { display: grid; grid-template-columns: 217px 25px minmax(0, 1fr); gap: 0 22px; position: relative; }
+    .timeline-date { color: var(--deep-purple); font-size: .93rem; font-weight: 700; line-height: 1.5; padding-top: 3px; }
+    .timeline-date span { display: block; font-size: .84rem; font-weight: 500; color: var(--muted); margin-top: 8px; }
+    .timeline-rail { position: relative; display: flex; justify-content: center; }
+    .timeline-rail::before { content: ''; display: block; width: 2px; position: absolute; top: 9px; bottom: -9px; background: var(--line); }
+    .timeline-rail::after { content: ''; position: absolute; top: 5px; left: 6px; width: 13px; height: 13px; border-radius: 50%; background: var(--white); border: 3px solid var(--purple); }
+    .timeline-item:first-child .timeline-rail::after { background: var(--purple); box-shadow: 0 0 0 5px var(--lavender); }
+    .timeline-item:last-child .timeline-rail::before { display: none; }
+    .timeline-content { padding: 0 0 36px; }
+    .timeline-item:last-child .timeline-content { padding-bottom: 0; }
+    .organization { color: var(--purple); font-weight: 700; font-size: .96rem; margin: 0 0 13px; }
+    .timeline-content .description { color: var(--muted); }
+    .education-layout { display: grid; grid-template-columns: 1.15fr .85fr; gap: 65px; }
+    .subheading { font-size: 1.12rem; color: var(--deep-purple); margin-bottom: 10px; }
+    .education-entry, .credential-entry { padding: 23px 0; border-top: 1px solid var(--line); }
+    .education-entry:last-child, .credential-entry:last-child { padding-bottom: 0; }
+    .education-entry h4, .credential-entry h4 { font-size: 1.1rem; font-weight: 800; }
+    .institution { color: var(--muted); font-weight: 500; }
+    .date-label { display: block; color: var(--deep-purple); font-size: .88rem; font-weight: 600; margin-top: 7px; }
+    .education-entry .details { color: var(--muted); margin-top: 15px; }
+    .detail-list { margin: 10px 0 0; padding-left: 21px; color: var(--muted); }
+    .detail-list li { margin: 4px 0; padding-left: 3px; }
+    .detail-list li::marker { color: var(--purple); }
+    .course-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .course-provider { border: 1px solid var(--line); background: var(--white); border-top: 3px solid var(--purple); padding: 25px 27px; border-radius: 12px; }
+    .course-provider h3 { color: var(--deep-purple); margin-bottom: 13px; }
+    .course-provider ul { list-style: none; margin: 0; padding: 0; }
+    .course-provider li { position: relative; padding: 12px 0 12px 22px; border-top: 1px solid var(--line); color: var(--ink); }
+    .course-provider li::before { content: ''; position: absolute; left: 0; top: 22px; width: 7px; height: 7px; border-radius: 50%; background: var(--purple); }
+    .course-provider li:last-child { padding-bottom: 0; }
+    .achievements-list, .volunteer-list { list-style: none; padding: 0; margin: 0; }
+    .achievement, .volunteer-entry { display: grid; grid-template-columns: minmax(160px, 210px) minmax(0, 1fr); align-items: baseline; gap: 20px 32px; padding: 22px 0; border-bottom: 1px solid var(--line); }
+    .achievement:first-child, .volunteer-entry:first-child { border-top: 1px solid var(--line); }
+    .achievement-status { color: var(--deep-purple); font-weight: 700; font-size: .95rem; }
+    .achievement h3, .volunteer-entry h3 { font-size: 1.12rem; margin: 0 0 3px; }
+    .achievement .date-label, .volunteer-entry .date-label { margin-top: 6px; }
+    .recognition { color: var(--muted); font-size: .96rem; }
+    .footer { border-top: 1px solid var(--line); background: var(--lavender); padding: 28px 0; }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .footer a { color: var(--deep-purple); font-size: .9rem; font-weight: 600; }
+    .footer-name { color: var(--deep-purple); font-family: 'Manrope', system-ui, sans-serif; font-weight: 800; }
+    @media (prefers-reduced-motion: no-preference) {
+      .hero-copy { animation: enter .65s ease-out both; }
+      @keyframes enter { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+    }
+    @media (max-width: 1050px) {
+      .container { width: calc(100% - 64px); }
+      .header-inner { gap: 18px; }
+      .nav { gap: 16px; }
+      .nav a { font-size: .8rem; }
+      .education-layout { gap: 38px; }
+    }
+    @media (max-width: 850px) {
+      :root { --header-height: 68px; }
+      .header-inner { flex-wrap: wrap; gap: 0; position: relative; }
+      .js .menu-toggle { display: inline-flex; }
+      .nav { display: flex; flex-direction: column; align-items: stretch; gap: 0; width: 100%; padding: 8px 0 16px; }
+      .nav a { font-size: .95rem; padding: 11px 5px; border-top: 1px solid var(--line); }
+      .nav a::after { display: none; }
+      .nav a[aria-current='location'] { background: var(--lavender); padding-left: 12px; }
+      .js .nav { display: none; }
+      .js .nav.is-open { display: flex; max-height: calc(100dvh - var(--header-height)); overflow-y: auto; }
+      .hero { padding: 62px 0 64px; }
+      .hero h1 { font-size: clamp(3.35rem, 8vw, 5rem); }
+      .section { padding: 60px 0; }
+      .timeline-item { grid-template-columns: 178px 22px minmax(0, 1fr); gap: 0 15px; }
+      .timeline-rail::after { left: 4px; }
+      .skills-list { gap: 0 24px; }
+      .about-layout { gap: 28px; }
+      .academic-summary { padding: 22px; gap: 16px; }
+    }
+    @media (max-width: 600px) {
+      .container { width: calc(100% - 40px); }
+      .hero { padding: 48px 0 48px; }
+      .about-layout, .skills-list, .education-layout, .course-layout { grid-template-columns: 1fr; }
+      .hero h1 { font-size: clamp(3.55rem, 15vw, 4.7rem); margin-bottom: 22px; }
+      .hero h1 span { display: inline; }
+      .hero h1 span + span::before { content: ' '; }
+      .role { font-size: 1.08rem; line-height: 1.65; }
+      .welcome { font-size: 1rem; margin-bottom: 23px; }
+      .section { padding: 49px 0; }
+      .section-head { margin-bottom: 24px; }
+      .section-head::before { margin-bottom: 13px; }
+      .about-layout { gap: 25px; }
+      .academic-summary { padding: 20px; }
+      .skills-list { gap: 0; }
+      .skill-group { padding: 19px 0; }
+      .timeline-item { grid-template-columns: 18px minmax(0, 1fr); gap: 0 14px; }
+      .timeline-date { grid-column: 2; grid-row: 1; padding-top: 0; margin-bottom: 10px; }
+      .timeline-date span { margin-top: 4px; }
+      .timeline-rail { grid-column: 1; grid-row: 1 / 3; }
+      .timeline-rail::after { left: 2px; top: 5px; }
+      .timeline-content { grid-column: 2; grid-row: 2; padding-bottom: 33px; }
+      .timeline-content h3 { font-size: 1.17rem; }
+      .organization { margin-bottom: 9px; }
+      .education-layout { gap: 31px; }
+      .course-layout { gap: 17px; }
+      .course-provider { padding: 20px; }
+      .achievement, .volunteer-entry { grid-template-columns: 1fr; gap: 5px; padding: 20px 0; }
+      .footer-inner { gap: 12px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#main" aria-label="Batool Yusuf, home">
+        Batool Yusuf
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation">
+        <span class="menu-icon" aria-hidden="true"></span> <span>Menu</span>
+      </button>
+      <nav class="nav" id="site-navigation" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#courses">Courses</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#volunteering">Volunteering</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <h1 id="hero-title"><span>Batool</span> <span>Yusuf</span></h1>
+          <p class="role">Software Engineer | Oracle Certified Java SE 17 Developer | AWS Certified</p>
+          <p class="welcome">Welcome to my portfolio. Explore my background, technical skills, and the experiences shaping my growth as a software engineer.</p>
+          <a class="button" href="#experience">Explore my experience <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-head"><h2 id="about-title">About me</h2></div>
+        <div class="about-layout">
+          <div class="about-copy">
+            <p>Software Engineer with a 3.97/4.00 GPA and first-place academic ranking from the University of Bahrain. An Oracle Certified Professional Java SE 17 Developer and AWS Certified Cloud Practitioner with practical experience in object-oriented programming and software development.</p>
+            <p>Currently advancing backend development expertise through Spring Boot and hands-on Java projects while expanding Python and data analytics capabilities through Data Science training at General Assembly.</p>
+          </div>
+          <div class="academic-summary" aria-label="Academic highlights">
+            <div class="stat"><span class="stat-value">Ranked 1st</span><span class="stat-label">Software Engineering major</span></div>
+            <div class="stat"><span class="stat-value">3.97/4.00</span><span class="stat-label">GPA</span></div>
+            <div class="stat"><span class="stat-value">4.00/4.00</span><span class="stat-label">Major GPA</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tint" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-head"><h2 id="skills-title">Skills &amp; tools</h2></div>
+        <div class="skills-list">
+          <div class="skill-group">
+            <h3>Programming &amp; backend</h3>
+            <ul class="tags">
+              <li>Java SE 17</li><li>Java</li><li>Object-Oriented Programming (OOP)</li><li>Data Structures &amp; Algorithms</li><li>Spring Boot (Currently Learning)</li><li>Python</li><li>SQL</li><li>PHP</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Web &amp; design</h3>
+            <ul class="tags"><li>JavaScript</li><li>HTML</li><li>CSS</li><li>WordPress</li><li>Figma</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Software engineering &amp; testing</h3>
+            <ul class="tags"><li>Software Development Life Cycle (SDLC)</li><li>Agile Methodologies</li><li>JUnit</li><li>Selenium</li><li>Cucumber</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Version control &amp; collaboration</h3>
+            <ul class="tags"><li>Git</li><li>GitHub</li><li>Bitbucket</li><li>Jira</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Data &amp; cloud</h3>
+            <ul class="tags"><li>Pandas (Currently Learning)</li><li>AWS Cloud Fundamentals</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Languages</h3>
+            <ul class="tags"><li>Arabic (Native)</li><li>English</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="section-head"><h2 id="experience-title">Work experience</h2></div>
+        <ol class="timeline">
+          <li class="timeline-item">
+            <div class="timeline-date">November 2026 - Present<span>3-Month Program | Expected Completion: January 2027</span></div>
+            <div class="timeline-rail" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <h3>Data Science Bootcamp</h3>
+              <p class="organization">General Assembly, Bahrain</p>
+              <p class="description">Completed foundational Python training and currently developing data analysis skills using Pandas, with upcoming coursework in Machine Learning and Large Language Models (LLMs).</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-date">June 2026 - September 2026</div>
+            <div class="timeline-rail" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <h3>Software Engineering Intern</h3>
+              <p class="organization">Array Innovation, Bahrain</p>
+              <p class="description">Developed Java programming and object-oriented design skills through structured technical training and practical development exercises. Contributed to a Java-based project involving (FIX) Protocol and practiced automated software testing using Selenium and Cucumber. Strengthened data structures, algorithms, and coding problem-solving skills through LeetCode challenges.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-date">June 2025 - January 2026<span>7 Months | Cooperative Learning Program</span></div>
+            <div class="timeline-rail" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <h3>IT Center Intern</h3>
+              <p class="organization">University of Bahrain</p>
+              <p class="description">Collaborated with IT Center staff to develop a university extracurricular activities platform using WordPress, contributing to both front-end and back-end functionality. Assisted in enhancing an IT asset management system and improving internal user interfaces.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section tint" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <div class="section-head"><h2 id="education-title">Education &amp; certifications</h2></div>
+        <div class="education-layout">
+          <div>
+            <h3 class="subheading">Education</h3>
+            <article class="education-entry">
+              <h4>B.Sc. in Software Engineering</h4>
+              <p class="institution">University of Bahrain</p>
+              <p class="date-label">September 2021 - June 2026</p>
+              <p class="details"><strong>GPA: 3.97/4.00 | Major GPA: 4.00/4.00</strong></p>
+              <ul class="detail-list">
+                <li>Ranked 1st in the major and graduated with First Class Honors</li>
+                <li>Recipient of the Ibn Hamzah Al-Maghribi Award for Academic Excellence</li>
+              </ul>
+            </article>
+            <article class="education-entry">
+              <h4>High School (Science Track)</h4>
+              <p class="institution">Sar Secondary Girls School</p>
+              <p class="date-label">September 2018 - June 2021</p>
+              <p class="details"><strong>GPA: 99.3%</strong></p>
+            </article>
+          </div>
+          <div>
+            <h3 class="subheading">Certifications</h3>
+            <article class="credential-entry">
+              <h4>Oracle Certified Professional, Java SE 17 Developer</h4>
+              <p class="institution">Oracle</p>
+              <p class="date-label">August 2026</p>
+            </article>
+            <article class="credential-entry">
+              <h4>AWS Certified Cloud Practitioner</h4>
+              <p class="institution">Amazon Web Services</p>
+              <p class="date-label">September 2024</p>
+            </article>
+            <article class="credential-entry">
+              <h4>IELTS - Overall Band Score: 5.5</h4>
+              <p class="date-label">April 2021</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="courses" aria-labelledby="courses-title">
+      <div class="container">
+        <div class="section-head"><h2 id="courses-title">Technical courses</h2></div>
+        <div class="course-layout">
+          <article class="course-provider">
+            <h3>Coursera</h3>
+            <ul>
+              <li>Introduction to Software Engineering</li>
+              <li>Introduction to HTML, CSS, &amp; JavaScript</li>
+              <li>Introduction to Cloud Computing</li>
+              <li>Getting Started with Git and GitHub</li>
+            </ul>
+          </article>
+          <article class="course-provider">
+            <h3>NVIDIA</h3>
+            <ul>
+              <li>Fundamentals of Deep Learning</li>
+              <li>Fundamentals of Accelerated Computing with CUDA C/C++</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tint" id="achievements" aria-labelledby="achievements-title">
+      <div class="container">
+        <div class="section-head"><h2 id="achievements-title">Awards &amp; achievements</h2></div>
+        <ul class="achievements-list">
+          <li class="achievement">
+            <p class="achievement-status">Finalist</p>
+            <div><h3>International Olympiad on Financial Security</h3><p class="recognition">Krasnoyarsk, Russia</p><p class="date-label">October 2025</p></div>
+          </li>
+          <li class="achievement">
+            <p class="achievement-status">Participant</p>
+            <div><h3>Startup Bahrain Weekend</h3><p class="date-label">October 2025</p></div>
+          </li>
+          <li class="achievement">
+            <p class="achievement-status">1st Place</p>
+            <div><h3>Data CosMos Hackathon</h3><p class="recognition">Best Innovative Solution</p><p class="date-label">April 2025</p></div>
+          </li>
+          <li class="achievement">
+            <p class="achievement-status">Participant</p>
+            <div><h3>Cyber Guards Hackathon</h3><p class="recognition">Cyber Inventors</p><p class="date-label">February 2025</p></div>
+          </li>
+          <li class="achievement">
+            <p class="achievement-status">Feasibility Award</p>
+            <div><h3>Khalid bin Hamad Competition for Innovation in Artificial Intelligence</h3><p class="date-label">April 2021</p></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="volunteering" aria-labelledby="volunteering-title">
+      <div class="container">
+        <div class="section-head"><h2 id="volunteering-title">Volunteering</h2></div>
+        <ul class="volunteer-list">
+          <li class="volunteer-entry">
+            <p class="achievement-status">August 2026</p>
+            <div><h3>Major Representative</h3><p class="recognition">Ba9maa Majors Fair</p></div>
+          </li>
+          <li class="volunteer-entry">
+            <p class="achievement-status">October 2024</p>
+            <div><h3>Volunteer</h3><p class="recognition">NASA Space Apps Challenge</p></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="footer-name">Batool Yusuf</span>
+      <a href="#main">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      'use strict';
+      document.documentElement.classList.add('js');
+      const toggle = document.querySelector('.menu-toggle');
+      const nav = document.getElementById('site-navigation');
+      const header = document.querySelector('.site-header');
+      const links = Array.from(nav.querySelectorAll('a[href^="#"]'));
+      const sections = links.map(link => document.querySelector(link.hash)).filter(Boolean);
+      const mobile = window.matchMedia('(max-width: 850px)');
+      function setMenu(open, returnFocus) {
+        nav.classList.toggle('is-open', open);
+        toggle.setAttribute('aria-expanded', String(open));
+        if (returnFocus) toggle.focus();
+      }
+      toggle.addEventListener('click', () => setMenu(toggle.getAttribute('aria-expanded') !== 'true', false));
+      document.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+          setMenu(false, true);
+        }
+      });
+      document.addEventListener('click', event => {
+        if (!header.contains(event.target) && toggle.getAttribute('aria-expanded') === 'true') setMenu(false, false);
+      });
+      links.forEach(link => link.addEventListener('click', () => {
+        if (mobile.matches) {
+          setMenu(false, false);
+          const target = document.querySelector(link.hash);
+          if (target) {
+            target.setAttribute('tabindex', '-1');
+            target.focus({ preventScroll: true });
+          }
+        }
+      }));
+      mobile.addEventListener('change', () => setMenu(false, false));
+      let scheduled = false;
+      function updateCurrentSection() {
+        let current = null;
+        const threshold = header.offsetHeight + 45;
+        for (const section of sections) {
+          if (section.getBoundingClientRect().top <= threshold) current = section.id;
+        }
+        for (const link of links) {
+          if (link.hash === '#' + current) link.setAttribute('aria-current', 'location');
+          else link.removeAttribute('aria-current');
+        }
+        scheduled = false;
+      }
+      function requestUpdate() {
+        if (!scheduled) {
+          scheduled = true;
+          window.requestAnimationFrame(updateCurrentSection);
+        }
+      }
+      window.addEventListener('scroll', requestUpdate, { passive: true });
+      window.addEventListener('resize', requestUpdate);
+      window.addEventListener('load', requestUpdate);
+      updateCurrentSection();
+    }());
+  </script>
+</body>
+</html>
